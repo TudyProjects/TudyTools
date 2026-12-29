@@ -1,0 +1,13 @@
+# TudyTools Yapılandırması
+# Language: en (English) | tr (Türkçe)
+locale: en
+
+tools:
+  axe-max-logs: 128
+  lore-refresh-seconds: 30
+
+# Otomatik Güncelleme (GitHub Releases)
+auto-update: false
+update-checker:
+  enabled: true
+  github-repo: "TudyProjects/TudyTools"

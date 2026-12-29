@@ -1,0 +1,51 @@
+# TudyTools Mesaj Yapılandırması
+# type: CHAT | ACTIONBAR | TITLE
+
+messages:
+  no-permission:
+    type: CHAT
+    text: "<gray>Bu komutu kullanmak için yetkin yok.</gray>"
+
+  usage:
+    type: CHAT
+    text: "<gray>Kullanım: <white>/tt <oyuncu> <pickaxe|axe|shovel|sellaxe|hoe> <süre></white> (örn: 1d, 12h, 30m)</gray>"
+
+  player-not-found:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>adlı oyuncu çevrimiçi değil.</gray>"
+
+  invalid-tool:
+    type: CHAT
+    text: "<gray>Geçersiz alet. Kullanılabilir: <white>pickaxe, axe, shovel, sellaxe, hoe</white></gray>"
+
+  invalid-duration:
+    type: CHAT
+    text: "<gray>Geçersiz süre. Örnek: <white>30m, 12h, 1d, 7d</white></gray>"
+
+  tool-given:
+    type: CHAT
+    text: "<white><target></white> <gray>oyuncusuna <aqua><tool></aqua> (<white><duration></white>) verildi.</gray>"
+
+  tool-received:
+    type: ACTIONBAR
+    text: "<aqua><tool></aqua> <gray>envanterine eklendi (<white><duration></white>).</gray>"
+
+  tool-expired:
+    type: ACTIONBAR
+    text: "<gray>Özel aletinin süresi dolduğu için imha oldu.</gray>"
+
+  container-sold:
+    type: ACTIONBAR
+    text: "<white><count></white> <gray>eşya satıldı, <aqua>$<total></aqua> kazandın.</gray>"
+
+  container-empty:
+    type: ACTIONBAR
+    text: "<gray>İçinde satılabilir eşya bulunamadı.</gray>"
+
+  crops-sold:
+    type: ACTIONBAR
+    text: "<white><count></white> <gray>ekin hasat edilip satıldı (<aqua>$<total></aqua>).</gray>"
+
+  reloaded:
+    type: CHAT
+    text: "<gray>TudyTools yapılandırması ve mesajları yenilendi.</gray>"

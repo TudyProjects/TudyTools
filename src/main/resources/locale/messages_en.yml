@@ -1,0 +1,51 @@
+# TudyTools Messages (English)
+# type: CHAT | ACTIONBAR | TITLE
+
+messages:
+  no-permission:
+    type: CHAT
+    text: "<gray>You do not have permission to use this command.</gray>"
+
+  usage:
+    type: CHAT
+    text: "<gray>Usage: <white>/tt <player> <pickaxe|axe|shovel|sellaxe|hoe> <duration></white> (e.g. 1d, 12h, 30m)</gray>"
+
+  player-not-found:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>is not online.</gray>"
+
+  invalid-tool:
+    type: CHAT
+    text: "<gray>Invalid tool. Available: <white>pickaxe, axe, shovel, sellaxe, hoe</white></gray>"
+
+  invalid-duration:
+    type: CHAT
+    text: "<gray>Invalid duration. Examples: <white>30m, 12h, 1d, 7d</white></gray>"
+
+  tool-given:
+    type: CHAT
+    text: "<gray>Gave <aqua><tool></aqua> (<white><duration></white>) to <white><target></white>.</gray>"
+
+  tool-received:
+    type: ACTIONBAR
+    text: "<aqua><tool></aqua> <gray>added to your inventory (<white><duration></white>).</gray>"
+
+  tool-expired:
+    type: ACTIONBAR
+    text: "<gray>Your special tool has expired and disappeared.</gray>"
+
+  container-sold:
+    type: ACTIONBAR
+    text: "<gray>Sold <white><count></white> items for <aqua>$<total></aqua>.</gray>"
+
+  container-empty:
+    type: ACTIONBAR
+    text: "<gray>No sellable items found inside.</gray>"
+
+  crops-sold:
+    type: ACTIONBAR
+    text: "<gray>Harvested and sold <white><count></white> crops (<aqua>$<total></aqua>).</gray>"
+
+  reloaded:
+    type: CHAT
+    text: "<gray>TudyTools configuration and messages reloaded.</gray>"

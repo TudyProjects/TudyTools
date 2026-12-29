@@ -1,0 +1,17 @@
+name: TudyTools
+version: '${version}'
+main: com.tudysmp.tudytools.TudyToolsPlugin
+api-version: '26.4.1'
+softdepend: [Vault, TudyWorth]
+description: Süreli özel Netherite kazma, balta, kürek, satış baltası ve çapa eklentisi.
+authors:
+  - tudy314
+commands:
+  tt:
+    description: Süreli özel alet verir veya eklentiyi yeniler.
+    aliases: [tudytools]
+    usage: /tt <oyuncu> <pickaxe|axe|shovel|sellaxe|hoe> <süre> | /tt reload
+permissions:
+  tudytools.admin:
+    description: Özel alet verme ve reload yetkisi.
+    default: op
